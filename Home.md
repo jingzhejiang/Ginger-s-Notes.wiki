@@ -3,4 +3,4 @@ Welcome to the Ginger-s-Notes wiki!
 # 利用Github和Gitbook做笔记
 1. 先注册[Github](https://github.com/)，然后用Github账户注册[Gitbook](https://www.gitbook.com/)，从而管理两个网站。
 2. 在github上面创建一个新的Repository，进入创建的Repository，点击右边的Wiki，点击create the first page，创建第一个Wiki页面，每一个Wiki页面就是我们用于记录笔记的MD文件；在后续需要添加新笔记时，只需要在Wiki页面右上方点击添加page。
-3. 点击右侧“clone to desktop”图标，下载安装GitHub桌面版软件。
+3. 点击右侧“Clone to Desktop”图标，下载安装GitHub桌面版软件。
